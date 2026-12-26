@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "donuttracker",
+  "version": "${version}",
+  "name": "Donut Tracker",
+  "description": "StrafeCow's DonutSMP profit HUD: payments, auction and orders tracking, big-payment popup, stream giveaways.",
+  "authors": [
+    "StrafeCow"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.donuttracker.DonutTrackerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
